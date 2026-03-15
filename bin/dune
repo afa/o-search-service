@@ -1,4 +1,4 @@
 (executable
  (public_name search_service)
  (name main)
- (libraries search_service dream))
+ (libraries search_service dream pgx_unix))
